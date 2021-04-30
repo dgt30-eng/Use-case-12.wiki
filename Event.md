@@ -4,7 +4,7 @@ The event is the main part of this data ingestion API. This element is where the
 
 - URL: {baseUrl}/v1/**events**
 
-- Body (* required):
+- Body:
   
   ```
   {
@@ -25,23 +25,25 @@ The event is the main part of this data ingestion API. This element is where the
   }
   ```
   
-  - companyId * (text)
+  **\* = Required field**
   
-  - actionId * (text)
+  - companyId * (text): Certificate CN
+  
+  - actionId * (text): Unique event identifier
   
   - dgtId (text)
   
   - dgtSecurityId (text)
   
-  - beaconId * (text): beacon identifier
+  - beaconId * (text): unique beacon identifier (for example, the MAC)
   
   - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes
   
-  - timestamp * (UTC time): date and time in UTC format of when the event was generated
+  - timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time
   
-  - lon * (decimal number): longitude coordinates where the event was generated
+  - lon * (decimal number): longitude in WGS 84 coordinate system where the event was generated
   
-  - lat * (decimal number): latitude coordinates where the event was generated
+  - lat * (decimal number): latitude in WGS 84 coordinate system where the event was generated
   
   - vehicleTypeId* (integer number): vehicle type identifier. Possible values in / vehicleTypes
   
@@ -51,4 +53,4 @@ The event is the main part of this data ingestion API. This element is where the
   
   - deviceUseTypeId * (integer number): identifier of the type of use of the device that sends the information. Possible values in / deviceUseTypes
   
-  - speed (integer number): speed at which the element is at the moment it sends the event
+  - speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
