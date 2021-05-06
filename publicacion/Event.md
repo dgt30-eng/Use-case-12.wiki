@@ -19,8 +19,8 @@ The event is the main part of this data ingestion API. This element is where the
       "lat": 40.36586,
       "vehicleTypeId": 1,
       "informationQualityId": 1,
-      "deviceTypeId": 1,
-      "deviceUseTypeId": 1,
+      "deviceTypeId": 1,
+      "deviceUseTypeId": 1,
       "speed": 120
   }
   ```
