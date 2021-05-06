@@ -63,7 +63,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - The position provided by the GPS must not have an error greater than 5 meters
   
-  - Dada la criticidad de esta información, se requerirá que los eventos se generen desde el momento en que los trabajadores entren en la zona de riesgo, y se dejen de enviar cuando salgan de la misma
+  - Given the criticality of this information, events will be required to be generated from the moment workers enter the risk zone, and stop being sent when they leave it
   
   - A maximum age of 15 seconds from UTC time is required
   
