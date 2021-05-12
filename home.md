@@ -22,7 +22,7 @@ To **publish** information, a REST API is available:
 
 ## Subscription
 
-The service subscription part of use case 5 will be done using the MQTT protocol.
+The service subscription part of use case 12 will be done using the MQTT protocol.
 
 **MQTT (MQ Telemetry Transport)** is a messaging protocol used as a simple and lightweight method to transfer data to / from low-power devices.
 
