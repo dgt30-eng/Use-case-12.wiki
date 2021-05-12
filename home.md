@@ -30,6 +30,6 @@ The protocol supports a single messaging pattern, the **Publish-Subscribe** patt
 
 Subscription to the service of this use case must be through the topic:
 
-> usecase5/events
+> usecase12/events
 
 See more information and a connection example [here](https://gitlab.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).
