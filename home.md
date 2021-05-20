@@ -1,5 +1,13 @@
 **Use Case 12** is dedicated to information related to the protection in real time of workers who carry out conservation actions on the roads.
 
+Receipt and publication of data related to the real-time positioning of:
+
+- Maintenance workers
+
+- Construction and maintenance vehicles found on the tracks
+
+This information can be sent to the DGT 3.0 platform either by IoT devices or by Apps that can be used to position these elements on the road.
+
 All requests made to the API must be sent to the following URL (URL base):
 
 > https://use-case-12-dev.cmobility30.es:8443
