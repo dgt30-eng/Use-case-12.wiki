@@ -73,6 +73,14 @@ In the topic, the events are published in JSON format. Here you can see an examp
 
 - speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
 
+- provinceId (integer number): identifier of the province where the event is generated according to the [INE](https://www.ine.es/daco/daco42/codmun/cod_provincia_estandar.htm)
+
+- road (integer number): official name of the road where the event is generated
+
+- pk (integer number): kilometer point where the event is generated
+
+- direction (String): direction of the road where the event is generated. UP = Upward direction, DOWN = Downward direction, UNKNOWN = Unknown
+
 See more information and a connection example [here](https://gitlab.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).
 
 **Note:** *The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumer interface can be tested.*
