@@ -14,7 +14,7 @@ All requests made to the API must be sent to the following URL (URL base):
 
 ## Publication
 
-To **publish** information, a REST API is available:
+This use case has a REST API for the publication (sending) of the data by the companies that request it. Details of this can be found in the following sections:
 
 - General details for making a request:
 
@@ -30,7 +30,7 @@ To **publish** information, a REST API is available:
 
 ## Subscription
 
-The service subscription part of use case 12 will be done using the MQTT protocol.
+This use case also has a subscription service (reception) to the data for the companies that request it through the MQTT protocol. Below you can find the details of this:
 
 **MQTT (MQ Telemetry Transport)** is a messaging protocol used as a simple and lightweight method to transfer data to / from low-power devices.
 
@@ -40,8 +40,39 @@ Subscription to the service of this use case must be through the topic:
 
 > usecase12/events
 
+In the topic, the events are published in JSON format. Here you can see an example:
+
+```json
+​​​​​​​​{
+"beaconTypeId": 1,
+"timestamp": "2021-06-02T13:34:56.747Z",
+"lon": -4.304818,
+"lat": 41.312456,
+"eventTypeId": 1,
+"speed": 85,
+"provinceId": 40,
+"road": "A-601",
+"pk": 64.73,
+"direction": "UP"
+}​​​​​​​​
+```
+
+- beaconTypeId (integer number): beacon type identifier. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique
+
+- timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 30 seconds old with respect to UTC time. The date must end with the character 'Z' that marks that it is in UTC
+
+- lon * (decimal number): longitude in WGS 84 coordinate system where the event was generated
+
+- lat * (decimal number): latitude in WGS 84 coordinate system where the event was generated
+
+- vehicleTypeId* (integer number): vehicle type identifier. 1 = Car, 2 = Motorbike
+
+- deviceTypeId * (integer number): identifier of the type of device from which the information is sent. 1 = Baliza, 2 = Chaleco, 3 = Cono
+
+- deviceUseTypeId * (integer number): identifier of the type of use of the device that sends the information. 1 = Worker, 2 = Vehicle
+
+- speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
+
 See more information and a connection example [here](https://gitlab.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).
 
-#### Information available:
-
-The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumer interface can be tested.
+**Note:** *The information that is being published in the development environment is a simulation with non-real information that changes throughout the day, so that the consumer interface can be tested.*
