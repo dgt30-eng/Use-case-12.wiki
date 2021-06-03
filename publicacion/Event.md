@@ -44,7 +44,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - deviceUseTypeId * (integer number): identifier of the type of use of the device that sends the information. Possible values in / deviceUseTypes. 1 = Worker, 2 = Vehicle
   
-  - speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
+  - speed * (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
   
   #### Requirements
   
