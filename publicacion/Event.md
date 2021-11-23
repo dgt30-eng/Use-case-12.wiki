@@ -40,7 +40,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - hdop * (integer number): DOP value to determine the quality of the GPS information. More information [here](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
-  - deviceTypeId * (integer number): identifier of the type of device from which the information is sent. Possible values in / deviceTypes. 1 = Baliza, 2 = Chaleco, 3 = Cono
+  - deviceTypeId * (integer number): identifier of the type of device from which the information is sent. Possible values in / deviceTypes. 1 = Baliza, 2 = Chaleco, 3 = Cono conectado
   
   - deviceUseTypeId * (integer number): identifier of the type of use of the device that sends the information. Possible values in / deviceUseTypes. 1 = Worker, 2 = Vehicle
   
@@ -59,3 +59,5 @@ The event is the main part of this data ingestion API. This element is where the
   - A maximum age of 15 seconds from UTC time is required
   
   - A refresh rate of 15 seconds is estimated for roads with a maximum speed of 120 km / h and 20 seconds for roads with a maximum speed of less than or equal to 90 km / h from the moment of entry, and during the entire stay within the road risk zone
+  
+  - In the case that the type of device is a connected cone (deviceTypeId = 3), the frequency of sending the message will be at least 10 minutes
