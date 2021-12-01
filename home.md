@@ -140,6 +140,10 @@ These errors will have three main categories:
   | 10   | Event is marked as expired by timestamp                             |
   | 11   | Missing request header                                              |
   | 12   | Access denied role                                                  |
+  | 13   | There is an error in one or more elements of the list               |
+  | 14   | Cone use type must be Infraestructure                               |
+  | 15   | Cone vehicle type must be None                                      |
+  | 16   | Cone beacon type must be Unique                                     |
 
 In the case of getting an error *3 - Missing required property*, the response obtained will have a value in the message that will indicate the missing fields to send:
 
@@ -157,4 +161,4 @@ In the case of getting an error *3 - Missing required property*, the response ob
   
   | Code | Message        |
   | ---- | -------------- |
-  | 13   | Internal error |
+  | 17   | Internal error |
