@@ -72,6 +72,10 @@ These endpoints return information about the types of data that can make up the 
           "id": 2,
           "name": "Vehicle"
       }
+      {
+          "id": 3,
+          "name": "Infraestructure"
+      }
   ]
   ```
 
