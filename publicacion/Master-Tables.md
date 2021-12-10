@@ -49,7 +49,7 @@ These endpoints return information about the types of data that can make up the 
       },
       {
           "id": 3,
-          "name": "Cono conectado"
+          "name": "Cono"
       }
   ]
   ```
@@ -85,6 +85,10 @@ These endpoints return information about the types of data that can make up the 
   
   ```json
   [
+      {
+          "id": 0,
+          "name": "None"
+      },
       {
           "id": 1,
           "name": "Car"
