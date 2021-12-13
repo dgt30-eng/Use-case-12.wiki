@@ -36,23 +36,23 @@ The event is the main part of this data ingestion API. This element is where the
   
   - lat * (decimal number): latitude in WGS 84 coordinate system where the event was generated
   
-  - vehicleTypeId* (integer number): vehicle type identifier. Possible values in / vehicleTypes. 1 = Car, 2 = Motorbike
+  - vehicleTypeId* (integer number): vehicle type identifier. Possible values in / vehicleTypes. 0 = None, 1 = Car, 2 = Motorbike
   
   - hdop * (integer number): DOP value to determine the quality of the GPS information. More information [here](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
   - deviceTypeId * (integer number): identifier of the type of device from which the information is sent. Possible values in / deviceTypes. 1 = Baliza, 2 = Chaleco, 3 = Cono conectado
   
-  - deviceUseTypeId * (integer number): identifier of the type of use of the device that sends the information. Possible values in / deviceUseTypes. 1 = Worker, 2 = Vehicle
+  - deviceUseTypeId * (integer number): identifier of the type of use of the device that sends the information. Possible values in / deviceUseTypes. 1 = Worker, 2 = Vehicle, 3 = Infrastructure
   
   - speed * (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
 
 <u>Note:</u> In case the device type is a cone (deviceType = 3), the following fields must have certain values:
 
-- beaconType = 4
+- beaconType = 4 (Unique)
 
-- vehicleType = 0
+- vehicleType = 0 (None)
 
-- deviceUseType = 3
+- deviceUseType = 3 (Infrastructure)
 
 #### Requirements
 

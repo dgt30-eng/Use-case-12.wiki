@@ -80,11 +80,11 @@ In the topic, the events are published in JSON format. Here you can see an examp
 
 - lat (decimal number): latitude in WGS 84 coordinate system where the event was generated
 
-- vehicleTypeId (integer number): vehicle type identifier. 1 = Car, 2 = Motorbike
+- vehicleTypeId (integer number): vehicle type identifier. 0 = None, 1 = Car, 2 = Motorbike
 
 - deviceTypeId (integer number): identifier of the type of device from which the information is sent. 1 = Baliza, 2 = Chaleco, 3 = Cono
 
-- deviceUseTypeId (integer number): identifier of the type of use of the device that sends the information. 1 = Worker, 2 = Vehicle
+- deviceUseTypeId (integer number): identifier of the type of use of the device that sends the information. 1 = Worker, 2 = Vehicle, 3 = Infrastructure
 
 - speed (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
 

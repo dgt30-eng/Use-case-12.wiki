@@ -74,7 +74,7 @@ These endpoints return information about the types of data that can make up the 
       }
       {
           "id": 3,
-          "name": "Infraestructure"
+          "name": "Infrastructure"
       }
   ]
   ```
