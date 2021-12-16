@@ -48,7 +48,7 @@ The event is the main part of this data ingestion API. This element is where the
 
 <u>Note:</u> In case the device type is a cone (deviceType = 3), the following fields must have certain values:
 
-- beaconType = 4 (Unique)
+- 
 
 - vehicleType = 0 (None)
 
