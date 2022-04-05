@@ -137,7 +137,7 @@ These errors will have three main categories:
   | 9    | Required request body is missing                                    |
   | 10   | Event is marked as expired by timestamp                             |
   | 11   | Missing request header                                              |
-  | 12   | Access denied role                                                  |
+  | 12   | Permission denied. Role assigned to user missing                                                  |
   | 13   | There is an error in one or more elements of the list               |
   | 14   | Cone use type must be Infraestructure                               |
   | 15   | Cone vehicle type must be None                                      |
