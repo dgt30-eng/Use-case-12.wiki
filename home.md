@@ -1,4 +1,4 @@
-**Use Case 12** is dedicated to information related to the protection in real time of workers who carry out conservation actions on the roads.
+**Use Case 12** is dedicated to information related to the protection in real time of workers who carry out conservation actions on the roads. This service include the information provided by **Connected Cones**
 
 Receipt and publication of data related to the real-time positioning of:
 
