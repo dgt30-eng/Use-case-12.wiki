@@ -14,11 +14,12 @@ The event is the main part of this data ingestion API. This element is where the
       "timestamp": "2021-03-15T13:34:00.000Z",
       "lon": -3.45368,
       "lat": 40.36586,
-      "vehicleTypeId": 1,
+      "vehicleTypeId": 0,
       "hdop": 1,
-      "deviceTypeId": 1,
-      "deviceUseTypeId": 1,
-      "speed": 120
+      "deviceTypeId": 3,
+      "deviceUseTypeId": 3,
+      "speed": 0,
+      "eventTypeId": 1
   }
   ```
   
@@ -46,13 +47,18 @@ The event is the main part of this data ingestion API. This element is where the
   
   - speed * (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
 
-<u>Note:</u> In case the device type is a cone (deviceType = 3), the following fields must have certain values:
+  - evenTypeId * : identifier of the event type. Possible values 1 = On, 2 = Activated, 3
+= Off
 
-- 
+<u>Note:</u> In case the device type is a cone (deviceType = 3), the following fields must have certain values:
 
 - vehicleType = 0 (None)
 
 - deviceUseType = 3 (Infrastructure)
+
+- beaconTypeId = 1 (Start)
+
+- speed < 10
 
 #### Requirements
 
