@@ -8,7 +8,7 @@ Receipt and publication of data related to the real-time positioning of:
 
 This information can be sent to the DGT 3.0 platform either by IoT devices or by Apps that can be used to position these elements on the road.
 
-The platform has two different functionalities for the **publication (sending)** and for the **subscription (reception)** of information. The first is through a REST API and the second through a real-time MQTT service.
+The platform has two different functionalities for the **publication (sending)** ~~and for the **subscription (reception)**~~ of information. The first is through a REST API ~~and the second through a real-time MQTT service~~.
 
 Both the publication and subscription functionality require different access certificates that must be requested and supplied by DGT 3.0. If these certificates have not already been requested, they should be requested from *[soporte@cmobility30.es](mailto:soporte@cmobility30.es)*.
 
