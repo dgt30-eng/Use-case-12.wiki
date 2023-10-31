@@ -68,10 +68,4 @@ In order to maintain the quality of the messages, the following requirements wil
 
 - The position provided by the GPS must not have an error greater than 5 meters
 
-- Given the criticality of this information, events will be required to be generated from the moment workers enter the risk zone, and stop being sent when they leave it
-
-- A maximum age of 15 seconds from UTC time is required
-
-- A refresh rate of 15 seconds is estimated for roads with a maximum speed of 120 km / h and 20 seconds for roads with a maximum speed of less than or equal to 90 km / h from the moment of entry, and during the entire stay within the road risk zone
-
-- In the case that the type of device is a connected cone (deviceTypeId = 3), the frequency of sending the message will be at least 10 minutes
+- In the case that the type of device is a connected cone (deviceTypeId = 3), the maximum frequency of sending the message will be 10 minutes
