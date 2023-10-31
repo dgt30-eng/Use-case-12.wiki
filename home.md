@@ -12,12 +12,14 @@ The platform has two different functionalities for the **publication (sending)**
 
 Both the publication and subscription functionality require different access certificates that must be requested and supplied by DGT 3.0. If these certificates have not already been requested, they should be requested from *[soporte@cmobility30.es](mailto:soporte@cmobility30.es)*.
 
+**Everything related to MQTT is temporarily disabled.**
+
 Below are the URLs with which each functionality is accessed:
 
 | Mode         | URL                                    | Description                                            |
 | ------------ | -------------------------------------- | ------------------------------------------------------ |
 | Publication  | https://pre.cmobility30.es/use-case-12 | Client integration environment endpoint for publishing |
-| Subscription | mqtt://mqtt.pre.cmobility30.es:8883    | Integration environment endpoint for subscription      |
+| ~~Subscription~~ | ~~mqtt://mqtt.pre.cmobility30.es:8883~~    | ~~Integration environment endpoint for subscription~~      |
 
 The two functionalities are described below.
 
@@ -37,7 +39,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 > [Event](publicacion/Event)
 
-## Subscription
+## ~~Subscription~~
 
 This use case also has a subscription service (reception) to the data for the companies that request it through the MQTT protocol. Below you can find the details of this:
 
