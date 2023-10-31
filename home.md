@@ -55,7 +55,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 ```json
 ​​​​​​​​{
-~~"actionId": "CLI_235",~~
+"actionId": "CLI_235",
 "beaconId": "cff92179-dc0a-47da-bd9e-5e9c5b14d251",
 "beaconTypeId": 1,
 "timestamp": "2021-06-02T13:34:56.747Z",
