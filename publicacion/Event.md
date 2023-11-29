@@ -68,4 +68,9 @@ In order to maintain the quality of the messages, the following requirements wil
 
 - The position provided by the GPS must not have an error greater than 5 meters
 
+- The order, quantity and frequency of messages are set out below:
+   1. Events of type **Encendido**, a single message (optional).
+   1. Events of type **Activado**, as many messages as the activity of the beacon with a frequency of 100 seconds between messages.
+   1. Events of type **Apagado**, a single message.
+
 - In the case that the type of device is a connected cone (deviceTypeId = 3), the maximum frequency of sending the message will be 10 minutes
