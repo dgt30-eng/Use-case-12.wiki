@@ -98,7 +98,7 @@ This use case has a REST API for the publication (sending) of the data by the co
 
 - ~~direction (String): direction of the road where the event is generated. UP = Upward direction, DOWN = Downward direction, UNKNOWN = Unknown~~
 
-~~See more information and a connection example [here](https://gitlab.devops.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT).~~
+~~See more information and a connection example [here](https://github.com/dgt30-eng/General/wiki/MQTT).~~
 
 ## Errors
 
