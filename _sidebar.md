@@ -2,10 +2,10 @@
 
 **Publication**
 
-- [Master Tables](publicacion/Master-Tables)
+- [Master Tables](Master-Tables)
 
-- [Event](publicacion/Event)
+- [Event](Event)
 
 **Subscription**
 
-- [MQTT](https://gitlab.cs.cmobility30.es/dgt3.0_eng/general/-/wikis/MQTT)
+- [MQTT](https://github.com/dgt30-eng/General/wiki/MQTT)
