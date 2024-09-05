@@ -12,7 +12,7 @@ The platform has the functionality for the **publication (sending)** of informat
 
 The publication functionality requires access certificates that must be requested and supplied by DGT 3.0. If these certificates have not already been requested, they should be requested from *[soporte@cmobility30.es](mailto:soporte@cmobility30.es)*.
 
-Below are the URLs with which each functionality is accessed:
+Below is the URL with which the functionality is accessed:
 
 | Mode         | URL                                    | Description                                            |
 | ------------ | -------------------------------------- | ------------------------------------------------------ |
