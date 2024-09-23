@@ -19,7 +19,8 @@ The event is the main part of this data ingestion API. This element is where the
       "deviceTypeId": 3,
       "deviceUseTypeId": 3,
       "speed": 0,
-      "eventTypeId": 1
+      "eventTypeId": 1,
+      "beaconDown": false
   }
   ```
   
@@ -50,6 +51,8 @@ The event is the main part of this data ingestion API. This element is where the
   - evenTypeId * : identifier of the event type. Possible values 1 = On, 2 = Activated, 3
 = Off
 
+  - beaconDown (boolean): allows to know if the cone is physically down. Possible values: true (if down), false (if up). This will be a required field for cones
+
 <u>Note:</u> In case the device type is a cone (deviceType = 3), the following fields must have certain values:
 
 - vehicleType = 0 (None)
@@ -59,6 +62,8 @@ The event is the main part of this data ingestion API. This element is where the
 - beaconTypeId = 1 (Start)
 
 - speed < 10
+
+- beaconDown = true/false
 
 #### Requirements
 
