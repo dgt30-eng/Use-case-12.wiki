@@ -14,11 +14,9 @@ The event is the main part of this data ingestion API. This element is where the
       "timestamp": "2021-03-15T13:34:00.000Z",
       "lon": -3.45368,
       "lat": 40.36586,
-      "vehicleTypeId": 0,
       "hdop": 1,
-      "deviceTypeId": 3,
+      "deviceTypeId": 1,
       "deviceUseTypeId": 3,
-      "speed": 0,
       "eventTypeId": 1,
       "beaconDown": false
   }
@@ -30,7 +28,7 @@ The event is the main part of this data ingestion API. This element is where the
   
   - beaconId * (text): unique beacon identifier (for example, the MAC)
   
-  - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes. 1 = Start, 2 = End, 3 = Intermediate, 4 = Unique
+  - beaconTypeId * (integer number): beacon type identifier. Possible values in / beaconTypes. 1 = Start, 2 = Intermediate, 3 = End, 4 = Unique
   
   - timestamp * (UTC time): date and time in UTC format of when the event was generated. It must be a maximum of 15 seconds old with respect to UTC time,and furthermore it cannot be a future timestamp. The date must end with the character 'Z' that marks that it is in UTC
   
@@ -38,32 +36,15 @@ The event is the main part of this data ingestion API. This element is where the
   
   - lat * (decimal number): latitude in WGS 84 coordinate system where the event was generated
   
-  - vehicleTypeId* (integer number): vehicle type identifier. Possible values in / vehicleTypes. 0 = None, 1 = Car, 2 = Motorbike
-  
   - hdop * (integer number): DOP value to determine the quality of the GPS information. More information [here](https://en.wikipedia.org/wiki/Dilution_of_precision_(navigation))
   
-  - deviceTypeId * (integer number): identifier of the type of device from which the information is sent. Possible values in / deviceTypes. 1 = Baliza, 2 = Chaleco, 3 = Cono conectado
+  - deviceTypeId * (integer number): identifier of the type of device from which the information is sent. Possible values in / deviceTypes. 1 = Cono
   
-  - deviceUseTypeId * (integer number): identifier of the type of use of the device that sends the information. Possible values in / deviceUseTypes. 1 = Worker, 2 = Vehicle, 3 = Infrastructure
-  
-  - speed * (integer number): speed measured in kilometers per hour at which the element is at the moment it sends the event
+  - deviceUseTypeId * (integer number): identifier of the type of use of the device that sends the information. Possible values in / deviceUseTypes. 3 = Infrastructure
 
-  - evenTypeId * : identifier of the event type. Possible values 1 = On, 2 = Activated, 3
-= Off
+  - evenTypeId * : identifier of the event type. Possible values 1 = On, 2 = Activated, 3 = Off
 
   - beaconDown (boolean): allows to know if the cone is physically down. Possible values: true (if down), false (if up). This will be a required field for cones
-
-<u>Note:</u> In case the device type is a cone (deviceType = 3), the following fields must have certain values:
-
-- vehicleType = 0 (None)
-
-- deviceUseType = 3 (Infrastructure)
-
-- beaconTypeId = 1 (Start)
-
-- speed < 10
-
-- beaconDown = true/false
 
 #### Requirements
 
@@ -77,5 +58,3 @@ In order to maintain the quality of the messages, the following requirements wil
    1. Events of type **Encendido**, a single message (optional).
    1. Events of type **Activado**, as many messages as the activity of the beacon lasts with a frequency of 5 minutes between messages.
    1. Events of type **Apagado**, a single message.
-
-- In the case that the type of device is a connected cone (deviceTypeId = 3), the maximum frequency of sending the message will be 5 minutes
