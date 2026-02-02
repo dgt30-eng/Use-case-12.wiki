@@ -16,11 +16,11 @@ These endpoints return information about the types of data that can make up the 
       },
       {
           "id": 2,
-          "name": "End"
+          "name": "Intermediate"
       },
       {
           "id": 3,
-          "name": "Intermediate"
+          "name": "End"
       },
       {
           "id": 4,
@@ -41,19 +41,7 @@ These endpoints return information about the types of data that can make up the 
   [
       {
           "id": 1,
-          "name": "Baliza"
-      },
-      {
-          "id": 2,
-          "name": "Chaleco"
-      },
-      {
-          "id": 3,
           "name": "Cono"
-      },
-      {
-          "id": 4,
-          "name": "APP"
       }
   ]
   ```
@@ -69,41 +57,8 @@ These endpoints return information about the types of data that can make up the 
   ```json
   [
       {
-          "id": 1,
-          "name": "Worker"
-      },
-      {
-          "id": 2,
-          "name": "Vehicle"
-      }
-      {
           "id": 3,
           "name": "Infrastructure"
-      }
-  ]
-  ```
-
-#### Vehicle Types
-
-- Method: GET
-
-- URL: {baseUrl}/masterTables/v1/**vehicleTypes**
-
-- Returns list of elements (id, name)
-  
-  ```json
-  [
-      {
-          "id": 0,
-          "name": "None"
-      },
-      {
-          "id": 1,
-          "name": "Car"
-      },
-      {
-          "id": 2,
-          "name": "Motorbike"
       }
   ]
   ```
