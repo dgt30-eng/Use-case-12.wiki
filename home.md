@@ -2,9 +2,7 @@
 
 Receipt and publication of data related to the real-time positioning of:
 
-- Maintenance workers
-
-- Construction and maintenance vehicles found on the tracks
+- Connected devices that communicate the execution of works or the installation of traffic management and regulation signage that affect the ordinary road traffic flow.
 
 This information can be sent to the DGT 3.0 platform either by IoT devices or by Apps that can be used to position these elements on the road.
 
